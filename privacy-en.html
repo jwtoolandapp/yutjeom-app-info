@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Yutjeom</title>
+<style>
+  :root { --paper:#EDE7DA; --ink:#32342E; --vermilion:#C14B2F; --line:#C9C2B4; --faint:#8C8A80; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font-family:"Nanum Myeongjo","Apple SD Gothic Neo","Noto Serif KR",serif;
+         line-height:1.85; -webkit-text-size-adjust:100%; }
+  main { max-width:44rem; margin:0 auto; padding:3rem 1.5rem 5rem; }
+  .rule { border-top:1px solid var(--ink); border-bottom:1px solid var(--line); height:3px; margin:1.5rem 0 2.5rem; }
+  .kicker { color:var(--vermilion); font-size:.72rem; letter-spacing:.35em; margin:0; }
+  h1 { font-size:1.7rem; margin:.6rem 0 0; font-weight:600; }
+  .date { color:var(--faint); font-size:.85rem; margin:.4rem 0 0; }
+  h2 { font-size:1.12rem; margin:2.6rem 0 .6rem; font-weight:600; }
+  h3 { font-size:1rem; margin:1.8rem 0 .4rem; font-weight:600; }
+  p, li, td, th { font-size:.98rem; }
+  ul { padding-left:1.15rem; } li { margin:.35rem 0; }
+  table { border-collapse:collapse; width:100%; margin:1rem 0; }
+  th, td { text-align:left; vertical-align:top; padding:.55rem .6rem; border-top:1px solid var(--line); }
+  th { color:var(--faint); font-weight:500; font-size:.85rem; }
+  footer { margin-top:3.5rem; padding-top:1.2rem; border-top:1px solid var(--line); color:var(--faint); font-size:.82rem; }
+  a { color:var(--vermilion); }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">윷 점</p>
+  <h1>Privacy Policy</h1>
+  <p class="date">Yutjeom · Effective December 13, 2026 · Developer JW · Contact jw.toolandapp@gmail.com</p>
+  <div class="rule"></div>
+  <p>Yutjeom ("the app") lets you read the sixty-four readings of the yut-throwing divination recorded in the Joseon-era book Gyeongdo Japji, and keep a record of your throws. There is no account and no sign-in.</p>
+  <h2>1. What the app sends: anonymous usage statistics</h2>
+  <p>To learn how much the app is used, it sends only the items below to the developer's receiving server. This is on from the start, a notice appears once on first launch, and you can turn it off at any time in Settings under "Send usage statistics".</p>
+  <table><thead><tr><th>Item sent</th><th>Detail</th></tr></thead><tbody>
+  <tr><td>Per-install random ID</td><td>A random 32-character number created on your device the first time you open the app. It is not related to your name, an account, a phone number, a device serial number, or an advertising ID.</td></tr>
+  <tr><td>App opens</td><td>The date of first open, the date of last open, and the number of distinct days you opened the app</td></tr>
+  <tr><td>Throws</td><td>How many throws you started, how many you finished, and the date of the first finished one</td></tr>
+  <tr><td>Feature use</td><td>How many times you saved a note, shared a result, saved an image, or opened the collection</td></tr>
+  <tr><td>Pass screen</td><td>How many times the pass screen was opened (and from which route), how many times the purchase button was tapped, and how many purchases succeeded, were cancelled, or failed</td></tr>
+  <tr><td>App info</td><td>App version, operating system (iOS or Android), app language (Korean or English), and a development/release flag</td></tr>
+  </tbody></table>
+  <p><strong>Never sent:</strong> your question, your own note, the name or number of the reading you drew, your name, contacts, location, photos, exact times (dates only), device identifiers, or advertising identifiers.</p>
+  <p>The server does not store IP addresses, countries, or device models.</p>
+  <h3>Purpose</h3>
+  <p>To understand how much the app is really used, where people stop, and whether the pass screen is clear, so the app can be improved. Nothing is used for advertising, tracking you, or sale or disclosure to third parties.</p>
+  <h3>Retention and deletion</h3>
+  <ul>
+  <li>The server keeps one row per install and overwrites it when a newer value arrives. It does not build a time-ordered log.</li>
+  <li>Retention period: kept for as long as it is needed to improve the app. There is no automatic deletion of older records yet. The server holds only the anonymous install number, not a name or any other identifier, so one person's record cannot be singled out and deleted.</li>
+  <li>Turning the switch off stops new sending immediately and discards anything not yet sent. Turning it back on continues from where it stopped.</li>
+  <li>Deleting the app removes the install ID from your device. The server row is identified only by that ID and is not linked to your name or anything else, so after you delete the app even the developer cannot tell which row was yours.</li>
+  <li>Sending uses an encrypted connection (HTTPS). If sending fails the app carries on quietly and nothing else is affected.</li>
+  </ul>
+  <h3>Server</h3>
+  <p>The statistics are received and stored by a server the developer operates (Cloudflare Workers and a database). The cloud infrastructure provider only processes data on the developer's behalf and does not use it for its own purposes.</p>
+  <h2>2. What stays only on your device</h2>
+  <p>These are stored on your device only and are never sent to a server:</p>
+  <ul>
+  <li>your questions, your throw history, the readings you drew, your collection</li>
+  <li>your own notes (up to 500 characters)</li>
+  <li>settings (language, notifications, statistics switch) and today's free-throw count</li>
+  </ul>
+  <p>Deleting the app removes all of this. Deleting one record also deletes its note, what followed it, and its scheduled notification; readings already collected stay in your collection.</p>
+  <h2>3. Notifications</h2>
+  <p>Notifications are off by default. If you turn them on, they are scheduled on your device (local notifications) with no push server involved, and their text never contains your question, your note, a reading name, or a date. The permission is requested only when you turn notifications on; if you decline, throwing and records work as before.</p>
+  <h2>4. Photo library</h2>
+  <p>Only when you use "save image" does the app ask for permission to add the result image to your photo library. It does not read or send your other photos.</p>
+  <h2>5. In-app purchase</h2>
+  <p>The pass (KRW 3,300, a one-time purchase, not a subscription) is processed by the Apple App Store or Google Play. Payment details are never passed to the developer or stored by the app. The app only checks through the store whether you own the pass. Purchase history and refunds are managed in each store.</p>
+  <h2>6. Your choices</h2>
+  <ul>
+  <li>Settings &gt; Notifications and Privacy &gt; "Send usage statistics" off stops sending.</li>
+  <li>Notifications can be turned off in Settings or by revoking permission in device settings.</li>
+  <li>Deleting the app removes everything stored on your device.</li>
+  </ul>
+  <p>Every feature of the app works the same with statistics turned off.</p>
+  <h2>7. Children</h2>
+  <p>The app is not directed at children under 14 and does not collect names, contacts, or other identifying information.</p>
+  <h2>8. Changes</h2>
+  <p>If this policy changes, this page and the in-app notice will be updated and the effective date revised.</p>
+  <h2>9. Contact</h2>
+  <p><a href="mailto:jw.toolandapp@gmail.com">jw.toolandapp@gmail.com</a></p>
+  <footer>© 2026 JAEWON LEE · Yutjeom<br><a href="privacy.html">한국어</a></footer>
+</main>
+</body>
+</html>
